@@ -327,7 +327,8 @@
 		"visible"		"0"
 		"PaintBackgroundType"	"2"
 		"paintbackground"	"1"
-		"border"		"NoBorder"
+		"paintborder"		"1"
+		"border"		"WhiteBorderThick"
 		"bgcolor_override"	"ZeesBlack"
 
 		"TipLabel"
