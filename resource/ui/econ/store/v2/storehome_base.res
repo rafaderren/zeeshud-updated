@@ -294,7 +294,7 @@
 	{
 		"ControlName"		"CNavigationPanel"
 		"fieldName"			"ItemCategoryTabs"
-		"xpos"				"c-130"
+		"xpos"				"c-176"
 		"ypos"				"30"
 		"zpos"				"0"
 		"wide"				"430"
@@ -347,10 +347,10 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"ItemCategoryTabsBorder"
-		"xpos"			"c-134"
+		"xpos"			"c-180"
 		"ypos"			"27"
 		"zpos"			"-6"
-		"wide"			"274"
+		"wide"			"366"
 		"tall"			"40"
 		"autoResize"	"1"
 		"pinCorner"		"0"
