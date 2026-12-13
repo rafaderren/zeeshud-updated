@@ -85,7 +85,7 @@
 		"Command"				"cancel"
 		"sound_depressed"		"UI/buttonclick.wav"
 		"sound_released"		"UI/buttonclickrelease.wav"
-		"border_default"		"ZeesBorderWhite"
+		"border_default"		"ZeesBorderWhiteOpaque"
 		"border_armed"			"ZeesBorderColoredOpaque"
 		"paintbackground"		"0"
 	}
@@ -115,7 +115,7 @@
 		"Command"				"confirm"
 		"sound_depressed"		"UI/buttonclick.wav"
 		"sound_released"		"UI/buttonclickrelease.wav"
-		"border_default"		"ZeesBorderWhite"
+		"border_default"		"ZeesBorderWhiteOpaque"
 		"border_armed"			"ZeesBorderColoredOpaque"
 		"paintbackground"		"0"
 	}
