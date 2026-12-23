@@ -67,7 +67,7 @@
 			"ControlName"		"CExLabel"
 			"fieldName"		"WinningTeamLabelDropshadow"
 			"font"			"HudFontMediumSmallBold"
-			"fgcolor"		"black"
+			"fgcolor"		"ZeesBlack"
 			"xpos"			"3"
 			"ypos"			"1"
 			"wide"			"295"
@@ -99,6 +99,27 @@
 			"textAlignment"		"Center"
 		}
 	}
+
+	"WinReasonLabelShadow"
+	{	
+		"ControlName"		"CExLabel"
+		"fieldName"		"WinReasonLabelShadow"
+		"font"			"HudFontSmall"
+		"xpos"			"1"
+		"ypos"			"81"
+		"zpos"			"0"
+		"wide"			"292"
+		"tall"			"20"
+		"autoResize"		"0"
+		"pinCorner"		"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"labelText"		"%WinReasonLabel%"
+		"fgcolor"		"ZeesBlack"
+		"textAlignment"		"Center"
+		"dulltext"		"0"
+		"brighttext"		"0"
+	}
 	
 	"WinReasonLabel"
 	{	
@@ -118,6 +139,29 @@
 		"textAlignment"		"Center"
 		"dulltext"		"0"
 		"brighttext"		"0"
+	}
+
+	"DetailsLabelShadow"
+	{
+		"ControlName"		"CExLabel"
+		"fieldName"		"DetailsLabelShadow"
+		"font"			"HudFontSmallest"
+		"xpos"			"16"
+		"ypos"			"101"
+		"zpos"			"0"
+		"wide"			"265"
+		"tall"			"30"
+		"autoResize"		"0"
+		"pinCorner"		"0"
+		"visible"		"1"
+		"enabled"		"1"
+		"labelText"		"%DetailsLabel%"
+		"fgcolor"		"ZeesBlack"
+		"textAlignment"		"Center"
+		"dulltext"		"0"
+		"brighttext"		"0"
+		"wrap"			"1"
+		"centerwrap"	"1"
 	}
 
 	"DetailsLabel"

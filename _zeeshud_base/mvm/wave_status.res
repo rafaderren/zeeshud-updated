@@ -44,7 +44,7 @@
 		"ControlName"		"CExLabel"
 		"fieldName"			"WaveCountLabelShadow"
 		"font"				"FUTURA_BOLD_14"
-		"fgcolor"			"TransparentBlack"
+		"fgcolor"			"ZeesBlack"
 		"xpos"				"-1"
 		"ypos"				"-1"
 		"zpos"				"3"
@@ -107,7 +107,7 @@
 		"ypos"				"16"
 		"ypos_minmode"		"9"
 		"zpos"				"3"
-		"wide"				"118"
+		"wide"				"116"
 		"tall"				"6"
 		"visible"			"1"
 		"enabled"			"1"
@@ -133,7 +133,24 @@
 		"pinCorner"			"0"
 		"visible"			"1"
 		"enabled"			"1"
-		"fillcolor"			"ZeesRed"
+		"fillcolor"			"ZeesRed"			
+	}
+
+	"NewProgressBarBG2"
+	{
+		"ControlName"		"ImagePanel"
+		"fieldName"			"NewProgressBarBG2"
+		"xpos"				"273"
+		"ypos"				"17"
+		"ypos_minmode"		"9"
+		"zpos"				"-3"
+		"wide"				"118"
+		"tall"				"6"
+		"autoResize"		"0"
+		"pinCorner"			"0"
+		"visible"			"1"
+		"enabled"			"1"
+		"fillcolor"			"ZeesBlack"
 	}
 
 	"ProgressBarBG"

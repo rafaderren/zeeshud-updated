@@ -60,8 +60,8 @@
 			"tall"			"36"
 			"visible"		"1"
 			"enabled"		"1"
-			"fgcolor"		"black"		
-			"fgcolor_override"	"black"		
+			"fgcolor"		"ZeesBlack"		
+			"fgcolor_override"	"ZeesBlack"		
 		}
 		
 		"WaveCompleteLabel"
@@ -213,7 +213,7 @@
 			"ypos"			"20"
 			"wide"			"115"
 			"tall"			"30"
-			"fgcolor"		"Black"
+			"fgcolor"		"ZeesBlack"
 		}
 		
 		"RatingText"
@@ -243,7 +243,7 @@
 		"pinCorner"		"0"
 		"visible"		"0"
 		"enabled"		"1"
-		"image"			"../HUD/tournament_panel_brown"
+		"image"			"replay/thumbnails/box_3_n_t"
 
 		"src_corner_height"	"22"				// pixels inside the image
 		"src_corner_width"	"22"

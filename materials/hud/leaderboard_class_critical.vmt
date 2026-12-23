@@ -6,14 +6,15 @@
 	"$ignorez" 1
 	"%keywords" "tf"
 	"$translucent" 1
-   "Proxies"
-   {
-      "AnimatedTexture"
-      {
-         "animatedtexturevar" "$basetexture"
-         "animatedtextureframenumvar" "$frame"
-         "animatedtextureframerate" "6.5"
-      }
-   }
+
+   	"Proxies"
+	{
+		"AnimatedTexture"
+		{
+			"animatedtexturevar" "$basetexture"
+			"animatedtextureframenumvar" "$frame"
+			"animatedtextureframerate" "1.5"
+		}
+	}
 }
 
