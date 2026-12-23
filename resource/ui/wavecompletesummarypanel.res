@@ -187,6 +187,20 @@
 		"tall"			"400"
 		"autoResize"	"1"
 		"visible"		"1"
+
+		"RatingLabelShadow"
+		{
+			"ControlName"	"CExLabel"
+			"fieldName"		"RatingLabelShadow"
+			"font"			"HudFontSmall"
+			"labelText"		"%ratinglabel%"
+			"textAlignment" "center"
+			"xpos"			"1"
+			"ypos"			"6"
+			"wide"			"115"
+			"tall"			"20"
+			"fgcolor"		"ZeesBlack"
+		}
 		
 		"RatingLabel"
 		{
