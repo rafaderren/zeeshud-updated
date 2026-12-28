@@ -306,8 +306,8 @@
 		
 		if_mvm
 		{
-			"xpos"		"c-190"
-			"textAlignment"	"west"
+			"xpos"		"cs-0.5"
+			"textAlignment"	"center"
 			"ypos"		"80"
 		}
 	}
@@ -614,8 +614,8 @@
 		"fgcolor"		"ZeesWhite"
 		if_mvm
 		{
-			"xpos"		"c-190"
-			"textAlignment"	"west"
+			"xpos"		"cs-0.5"
+			"textAlignment"	"center"
 			"font"			"FUTURA_BOLD_24"
 			"ypos"		"68"
 		}

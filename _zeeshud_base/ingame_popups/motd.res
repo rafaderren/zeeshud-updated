@@ -184,7 +184,7 @@
 		"ypos"			"440"
 		"zpos"			"0"
 		"wide"			"f0"
-		"tall"			"40"
+		"tall"			"45"
 		"visible"		"1"
 		"enabled"		"1"
 		"bgcolor_override"	"0 0 0 255"
